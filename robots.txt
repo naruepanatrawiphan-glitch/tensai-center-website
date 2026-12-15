@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tensaicenter.netlify.app/sitemap.xml
